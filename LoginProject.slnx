@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Login.API/Login.API.csproj" />
+  <Project Path="Login.Application/Login.Application.csproj" />
+  <Project Path="Login.Domain/Login.Domain.csproj" />
+  <Project Path="Login.Infrastructure/Login.Infrastructure.csproj" />
+  <Project Path="Login.MVC/Login.MVC.csproj" />
+</Solution>
